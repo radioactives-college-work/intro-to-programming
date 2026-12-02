@@ -1,0 +1,91 @@
+Date,AppointmentType,Slots,Booked,Attended
+2026-09-07,Consultation,32,27,24
+2026-09-07,Dental Check,12,5,5
+2026-09-07,Nurse Clinic,20,18,15
+2026-09-07,Vaccination,24,16,15
+2026-09-07,Weight Clinic,10,9,7
+2026-09-08,Consultation,32,28,25
+2026-09-08,Dental Check,12,9,8
+2026-09-08,Nurse Clinic,20,16,14
+2026-09-08,Vaccination,24,17,15
+2026-09-08,Weight Clinic,10,8,6
+2026-09-09,Consultation,32,29,26
+2026-09-09,Dental Check,12,7,6
+2026-09-09,Nurse Clinic,20,15,13
+2026-09-09,Vaccination,24,18,16
+2026-09-09,Weight Clinic,10,8,7
+2026-09-10,Consultation,32,27,24
+2026-09-10,Dental Check,12,7,6
+2026-09-10,Nurse Clinic,20,18,15
+2026-09-10,Vaccination,24,14,13
+2026-09-10,Weight Clinic,10,9,7
+2026-09-11,Consultation,32,29,26
+2026-09-11,Dental Check,12,6,6
+2026-09-11, nurse clinic,20,16,13
+2026-09-11,Vaccination,24,14,13
+2026-09-11,Weight Clinic,10,9,7
+2026-09-12,Consultation,32,31,28
+2026-09-12,Dental Check,12,5,5
+2026-09-12,Nurse Clinic,20,18,15
+2026-09-12,Vaccination,24,15,14
+2026-09-12,Weight Clinic,10,9,7
+2026-09-14,Consultation,32,28,25
+2026-09-14,Dental Check,12,9,8
+2026-09-14,Nurse Clinic,20,14,12
+2026-09-14,Vaccination,24,19,17
+2026-09-14,Weight Clinic,10,6,5
+2026-09-15,Consultation,32,28,25
+2026-09-15,Dental Check,12,0,0
+2026-09-15,Nurse Clinic,20,13,11
+2026-09-15,Vaccination,24,15,14
+2026-09-15,Weight Clinic,10,6,5
+2026-09-16,Consultation,32,31,28
+2026-09-16,Dental Check,12,0,0
+2026-09-16,Nurse Clinic,20,17,14
+2026-09-16,Vaccination,24,18,17
+2026-09-16,Weight Clinic,10,9,7
+2026-09-17,Consultation,32,29,26
+2026-09-17,Dental Check,12,9,8
+2026-09-17,Nurse Clinic,20,15,12
+2026-09-17,Vaccination,24,18,16
+2026-09-17,Weight Clinic,10,8,6
+2026-09-18,Consultation,32,30,27
+2026-09-18,Dental Check,12,9,8
+2026-09-18,Nurse Clinic,20,16,13
+2026-09-18,Vaccination,24,19,18
+2026-09-18,Weight Clinic,10,5,4
+2026-09-19,Consultation,32,29,26
+2026-09-19,Dental Check,12,9,8
+2026-09-19,Nurse Clinic,20,17,14
+2026-09-19,Vaccination,24,20,18
+2026-09-19,Weight Clinic,10,7,71
+2026-09-21,Consultation,32,29,26
+2026-09-21,Dental Check,12,8,7
+2026-09-21,Nurse Clinic,20,17,14
+2026-09-21,Vaccination,24,21,20
+2026-09-21,Weight Clinic,10,5,4
+2026-09-22,Consultation,32,30,27
+2026-09-22,Dental Check,12,12,11
+2026-09-22,Nurse Clinic,20,17,14
+2026-09-22,Vaccination,24,21,19
+2026-09-22,Weight Clinic,10,6,4
+2026-09-23,Consultation,32,28,25
+2026-09-23,Dental Check,12,10,9
+2026-09-23,Nurse Clinic,20,15,13
+2026-09-23,Vaccination,24,24,22
+2026-09-23,Weight Clinic,10,4,3
+2026-09-24,Consultation,32,29,26
+2026-09-24,Dental Check,12,11,10
+2026-09-24,Nurse Clinic,20,18,15
+2026-09-24,Vaccination,24,19,
+2026-09-24,Weight Clinic,10,6,4
+2026-09-25,Consultation,32,29,26
+2026-09-25,Dental Check,12,11,10
+2026-09-25,Nurse Clinic,20,16,13
+2026-09-25,Vaccination,24,20,19
+2026-09-25,Weight Clinic,10,6,5
+2026-09-26,Consultation,32,28,25
+2026-09-26,Dental Check,12,12,10
+2026-09-26,Nurse Clinic,20,15,12
+2026-09-26,Vaccination,24,24,22
+2026-09-26,Weight Clinic,10,6,4

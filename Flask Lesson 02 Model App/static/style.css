@@ -1,0 +1,63 @@
+body {
+    font-family: 'Trebuchet MS', Tahoma, sans-serif;
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    color: #222;
+}
+
+nav {
+    margin-bottom: 1.5rem;
+}
+
+nav a {
+    margin-right: 1rem;
+    text-decoration: none;
+    color: #2c5f8a;
+    font-weight: bold;
+}
+
+.flashes {
+    list-style: none;
+    padding: 0.75rem 1rem;
+    margin: 0 0 1.5rem;
+    background: #eaf6ea;
+    border: 1px solid #9cd39c;
+    border-radius: 4px;
+}
+
+.add-task {
+    margin-bottom: 1.5rem;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.task-list li.done span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.task-list form {
+    display: inline;
+}
+
+textarea,
+input[type="text"] {
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+button {
+    cursor: pointer;
+}

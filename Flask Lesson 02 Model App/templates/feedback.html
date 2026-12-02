@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Feedback{% endblock %}
+
+{% block content %}
+    <h1>Send us your feedback</h1>
+
+    <form method="post">
+        <label for="message">Your message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="40" required></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+{% endblock %}
